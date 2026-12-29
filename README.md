@@ -1,39 +1,75 @@
+# NBA Player Performance Prediction — Linear Regression
 
-# Linear Regression
+## Project Overview
 
-## Dataset’i indirin
+This project explores **Linear Regression** using NBA player statistics to predict player performance based on minutes played.
 
-Dataset’e [buradan](https://wagon-public-datasets.s3.amazonaws.com/Machine%20Learning%20Datasets/NBA.csv) ulaşabilirsiniz.  
-Challenge notebook’unuzdan yalnızca pandas kullanarak bir DataFrame içine yükleyebilirsiniz 😉
+The main objective is to understand how playing time relates to player performance and evaluate whether adding another feature can improve the model's predictive performance.
 
+## Dataset
 
-## Dataset 🏀
+The project uses an NBA player dataset containing the following features:
 
-Dataset, 4000 NBA oyuncusunun istatistiklerini içerir, bunlar arasında:
+| Feature | Description |
+|---|---|
+| `season` | NBA season |
+| `poss` | Possessions |
+| `mp` | Minutes played |
+| `do_ratio` | Do ratio |
+| `pacing` | Pacing |
+| `win_rating` | Player performance rating (target variable) |
 
-- `season`: Oyuncunun oynadığı sezon (yıl)
-- `poss`: Oynanan possession sayısı
-- `mp`: Oynanan dakika sayısı
-- `do_ratio`: Oyuncunun savunma ve hücumda geçirdiği sürenin oranı; negatif değerler daha fazla savunma pozisyonunu ifade eder
-- `pacing`: Oyuncunun, 48 dakika başına takım possession’larına etkisi
-- `win_rating`: *Wins Above Replacement* rating’i; bir oyuncunun, aynı seviyedeki bir yedeğe kıyasla takıma kazandırdığı ek galibiyet sayısı
+## Methodology
 
+The project follows these steps:
 
-## Egzersiz
+1. **Data Loading:** Importing the NBA dataset using Pandas.
+2. **Exploratory Data Analysis:** Examining the relationship between minutes played and player performance through scatter plots.
+3. **Cross-Validation:** Evaluating the Linear Regression model using 5-fold cross-validation.
+4. **Model Evaluation:** Comparing minimum, maximum, and mean validation scores.
+5. **K-Fold Analysis:** Investigating how different numbers of folds affect model performance and execution time.
+6. **Model Training:** Fitting a Linear Regression model using minutes played (`mp`) as the initial feature.
+7. **Prediction:** Predicting the performance rating of a player who played 1,000 minutes.
+8. **Feature Selection:** Exploring additional variables and selecting `do_ratio` as a second feature.
+9. **Model Improvement:** Comparing the performance of the single-feature and two-feature models.
 
-Bu egzersizde, oyuncuların win rating’i ile oynadıkları dakika sayısı arasındaki ilişkiyi modelleyeceksiniz.
+## Technologies Used
 
-Bu süreçte şunları yapacaksınız:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-- Win rating, oynanan dakika sayısı ve diğer istatistikler arasındaki ilişkiyi görselleştirmek
-- K-Fold cross-validation kullanarak bir Linear Regression modelini değerlendirmek
-- Bir Linear Regression modeli eğitmek
-- Eğitilmiş modeli görselleştirmek
-- Modeli kullanarak yeni veriler için tahmin yapmak
+## Key Concepts
 
+- Simple Linear Regression
+- Multiple Linear Regression
+- Exploratory Data Analysis (EDA)
+- K-Fold Cross-Validation
+- Model Evaluation
+- Feature Selection
+- Predictive Modeling
 
-## Hadi Başlayalım!
+## Project Structure
 
-Egzersize başlamak için `jupyter notebook` içinde `Linear_Regression.ipynb` dosyasını açın ve talimatları takip edin.
+```text
+S16D1-S-data-linear-regression/
+│
+├── Linear_Regression.ipynb
+├── README.md
+├── Makefile
+└── tests/
+```
 
-🚀 Sıra sizde!
+## Conclusion
+
+This project demonstrates an end-to-end introductory regression workflow, from exploratory data analysis and cross-validation to prediction and feature selection.
+
+It highlights how additional relevant features can contribute to improving a regression model's predictive performance.
+
+---
+
+**Author:** Melis Babaç
