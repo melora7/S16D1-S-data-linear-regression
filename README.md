@@ -71,5 +71,4 @@ This project demonstrates an end-to-end introductory regression workflow, from e
 It highlights how additional relevant features can contribute to improving a regression model's predictive performance.
 
 ---
-
-**Author:** Melis Babaç
+-
